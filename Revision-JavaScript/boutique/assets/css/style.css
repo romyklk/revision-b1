@@ -1,0 +1,40 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+
+
+body {
+     font-family: Arial, sans-serif;
+     max-width: 900px;
+     margin: 20px auto;
+     padding: 0 16px;
+ }
+
+ #catalogue {
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+     gap: 16px;
+ }
+
+ .produit {
+     border: 1px solid #ccc;
+     border-radius: 8px;
+     padding: 12px;
+     text-align: center;
+ }
+
+ .produit img {
+     width: 100%;
+ }
+
+ .produit h2 {
+     font-size: 18px;
+     margin: 8px 0;
+ }
+
+ .info {
+     color: #1C4E6D;
+ }
